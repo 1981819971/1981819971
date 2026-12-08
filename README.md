@@ -4,16 +4,16 @@
 
 ## 在做的
 
-| 项目 | 一句话 | 栈 |
+| 项目 | 一句话 | 线上 |
 |:--|:--|:--|
-| **[万物有声 · 可回放](https://github.com/1981819971/wanwu-replay)** | 22.5 秒一镜到底动效片。滚动条就是播放条，往回滚就倒放 | React · TypeScript · Vite |
-| **[错题手帖](https://github.com/1981819971/cuotiji)** | 拍照识题，自动整理成可复习的错题本。两名学生连着用了 12 天 | 原生 JS · PWA · Android |
-| **[结伴出行](https://github.com/1981819971/kaifeng-trip)** | 2–6 人出行的全链路：行程时间轴、抢票倒计时、公摊记账与自动结算 | Node 原生 http · 原生 JS |
+| **错题手帖** | 拍照识题，自动整理成可复习的错题本。两名真实学生连续用了 12 天，累计 50 道题、复习 24 次 | [打开](https://cuoti-shoutie.app.workbuddy.host/?sharecode=VBTRZNM64L) · PWA + Android |
+| **萤火心镜** | 四幕叙事替代问卷：误入森林 → 林间对话 → 萤火心事馆 → 银的一封信；20 轮对话后生成沟通风格画像与一封回信 | [打开](https://heartmirror.app.workbuddy.host/?sharecode=QEKULAGZD6) · React |
+| **米粒** | 适老化语音助手：一句话完成跨 App 操作，覆盖 70 余项日常功能，意图链路 0.7–1.7 秒。天津 BoHack 2026 主赛道一等奖 | [官网](http://47.95.28.27:9001/) · 团队项目 |
 
 ## 技术栈
 
-`JavaScript` `TypeScript` `React` `Node.js` `Python` `C++`
+`JavaScript` `TypeScript` `React` `Vue` `Node.js` `Python` `C++`
 
 ## 关于这些仓库
 
-每个 README 都写了取舍和踩过的坑，不只有安装步骤。三个项目都有线上地址，点进去就能用，不用先 clone。
+作品都在线上，点开就能用，不用先 clone。每个仓库的 README 写了取舍和踩过的坑，不只有安装步骤。
